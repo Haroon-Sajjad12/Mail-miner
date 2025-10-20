@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mail Miner Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Mail Miner</h2>
+    <ul>
+      <li class="active">🏠 Dashboard</li>
+      <li>✉️ All Emails</li>
+      <li>⭐ Important Emails</li>
+      <li>📂 Remaining Emails</li>
+      <li>⚙️ Scenario Manager</li>
+      <li>🔧 Settings</li>
+    </ul>
+    <div class="logout">🚪 Logout</div>
+  </div>
+
+  <div class="main-content">
+    <header>
+      <h1>Mail Miner Dashboard</h1>
+      <div class="profile">👤 Professor</div>
+    </header>
+
+    <section class="content">
+      <div class="emails-section">
+        <div class="card">
+          <h2>Important Emails</h2>
+          <div class="email">
+            <p><strong>companyhr@techcorp.com</strong></p>
+            <p>Internship opportunity for CS students</p>
+            <span class="tag">Matched: Internship</span>
+          </div>
+          <div class="email">
+            <p><strong>hr@startup.com</strong></p>
+            <p>Graduate recruiting</p>
+            <span class="tag">Matched: Recruiter</span>
+          </div>
+          <div class="email">
+            <p><strong>recruiter@agency.org</strong></p>
+            <p>Invitation to interview</p>
+            <span class="tag">Matched: GPA ≥ 3.5</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>All Emails</h2>
+          <p><strong>professor@university.edu</strong> – Meeting agenda</p>
+          <p><strong>student123@college.edu</strong> – Assignment submission</p>
+          <p><strong>cse@university.edu</strong> – Course announcement</p>
+        </div>
+
+        <div class="card">
+          <h2>Remaining Emails</h2>
+          <p><strong>support@jobportal.com</strong> – Application status update</p>
+          <p><strong>info@eventhub.org</strong> – Upcoming tech seminar invite</p>
+          <p><strong>no-reply@newsletter.com</strong> – Weekly newsletter</p>
+        </div>
+      </div>
+
+      <div class="right-panel">
+        <div class="card">
+          <h2>Scenario Manager</h2>
+          <input type="text" placeholder="Internship emails">
+          <textarea placeholder="Internship, recruiter, CV, GPA = 3.5"></textarea>
+          <button>Save Scenario</button>
+        </div>
+
+        <div class="card">
+          <h2>Settings</h2>
+          <p>👤 Profile</p>
+          <p>📧 Gmail Connect</p>
+          <p>🔒 Security</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
